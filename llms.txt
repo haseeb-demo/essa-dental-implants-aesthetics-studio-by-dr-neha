@@ -1,0 +1,9 @@
+# /ESSA Dental, Implants & Aesthetics Studio by Dr. Neha/
+
+Canonical Origin: https://haseeb-demo.github.io/essa-dental-implants-aesthetics-studio-by-dr-neha
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/essa-dental-implants-aesthetics-studio-by-dr-neha/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/essa-dental-implants-aesthetics-studio-by-dr-neha/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/essa-dental-implants-aesthetics-studio-by-dr-neha/robots.txt): Crawler rules and permissions.
